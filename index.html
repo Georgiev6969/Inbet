@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inbet Premium Club</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #000;
+  color: #ccc;
+}
+
+header {
+  background-color: #111;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.logo img {
+  height: 100px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #ccc;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: gold;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(to bottom, #111, #000);
+}
+
+.hero h1 {
+  color: gold;
+  font-size: 3em;
+}
+
+.hero p {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: gold;
+  color: #000;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+h2 {
+  color: gold;
+  margin-bottom: 20px;
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid #333;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 10px;
+  background-color: #222;
+  border: 1px solid #444;
+  color: #fff;
+}
+
+button {
+  background-color: gold;
+  color: #000;
+  padding: 10px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #111;
+  color: #777;
+}
+
+  </style>
+</head>
+
+<body>
+  
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt=" logo" />
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#about">За нас</a></li>
+        <li><a href="#menu">Меню</a></li>
+        <li><a href="#gallery">Галерия</a></li>
+        <li><a href="#contact">Контакти</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Добре дошли в Inbet Premium Club</h1>
+    <p>Лукс. Атмосфера. Вкус.</p>
+    <a href="#contact" class="btn">Резервирай маса</a>
+  </section>
+
+  <section id="about">
+    <h2>За нас</h2>
+    <p>Inbet Premium Club е мястото, където стилът среща удоволствието. Насладете се на изискани напитки и уютна атмосфера в сърцето на града.</p>
+  </section>
+
+  <section id="menu">
+    <h2>Меню</h2>
+    <ul class="menu-list">
+      <li>Еспресо — 3.00 лв</li>
+      <li>Капучино — 4.00 лв</li>
+      <li>Коктейл Mojito — 9.00 лв</li>
+      <li>Домашен десерт — 6.00 лв</li>
+    </ul>
+  </section>
+
+  <section id="gallery">
+    <h2>Галерия</h2>
+    <p>Очаквайте скоро снимки от нашия клуб и събития.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Контакти</h2>
+    <p>Адрес: ул. Примерна 1, Монтана</p>
+    <p>Телефон: 0888 123 456</p>
+    <p>Email: info@inbetclub.bg</p>
+    <form>
+      <input type="text" placeholder="Вашето име" required />
+      <input type="email" placeholder="Вашият имейл" required />
+      <textarea placeholder="Съобщение или резервация..." required></textarea>
+      <button type="submit">Изпрати</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Inbet Premium Club. Всички права запазени.</p>
+  </footer>
+</body>
+</html>
